@@ -1,17 +1,62 @@
+# 🚗 Intelligent Vehicle Fault Prediction System
 
-# Run and deploy your AI app
+## 📖 Overview
+This project presents an AI-driven system for predicting vehicle faults using sensor data and machine learning techniques. The system analyzes real-time and historical vehicle parameters such as engine temperature, RPM, oil pressure, and vibration to identify potential failures before they occur.
 
-This contains everything you need to run your app locally.
+The goal is to enable **predictive maintenance**, reduce unexpected breakdowns, and improve overall vehicle reliability and safety.
 
-View your app in AI Studio: https://ai.studio/apps/drive/1miu6EbFXeXGTYrmSzfvTtRWBCr8mmcih
+---
 
-## Run Locally
+## 🎯 Objectives
+- Predict potential vehicle faults using machine learning models
+- Analyze sensor data to detect abnormal patterns
+- Enable proactive maintenance instead of reactive repairs
+- Provide insights through an interactive dashboard
 
-**Prerequisites:**  Node.js
+---
 
+## ⚙️ System Architecture
+The system consists of the following components:
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+- **Data Processing Layer**
+  - Data cleaning and preprocessing
+  - Feature engineering for model input
+
+- **Machine Learning Model**
+  - Model trained on vehicle sensor data
+  - Predicts fault probability / failure risk
+  - Evaluated using metrics like Accuracy, Precision, Recall, F1-score
+
+- **Backend**
+  - Handles model inference and API communication
+
+- **Frontend / Dashboard**
+  - Displays predictions and insights
+  - Visualizes vehicle health in real-time
+
+---
+
+## 📊 Features
+- 🔍 Fault prediction using ML algorithms
+- 📈 Real-time monitoring of vehicle health
+- ⚠️ Early warning system for potential failures
+- 📊 Data visualization dashboard
+- ⚡ Scalable architecture for multiple vehicles
+
+---
+
+## 🧠 Machine Learning Details
+- Algorithms Used: (e.g., Random Forest / Gradient Boosting / etc.)
+- Input Features:
+  - Engine Temperature
+  - RPM
+  - Oil Pressure
+  - Vibration
+  - Speed
+- Output:
+  - Fault prediction (Failure / No Failure)
+  - Probability score
+
+---
+
+## 📁 Project Structure
